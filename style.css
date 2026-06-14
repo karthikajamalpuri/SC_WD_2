@@ -1,0 +1,135 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+
+  height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:linear-gradient(135deg,#141e30,#cd45bd);
+}
+
+/* Container */
+
+.container{
+
+  width:400px;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.1);
+
+  backdrop-filter:blur(10px);
+
+  box-shadow:0 8px 20px rgba(0,0,0,0.3);
+
+  text-align:center;
+
+  color:white;
+}
+
+/* Heading */
+
+h1{
+
+  margin-bottom:20px;
+
+  letter-spacing:2px;
+}
+
+/* Timer Display */
+
+#display{
+
+  font-size:38px;
+
+  margin:25px 0;
+
+  font-weight:bold;
+}
+
+/* Buttons */
+
+.buttons button{
+
+  padding:12px 18px;
+
+  margin:8px;
+
+  border:none;
+
+  border-radius:30px;
+
+  background:#ce68d7;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+  transition:0.3s;
+}
+
+/* Hover Effect */
+
+.buttons button:hover{
+
+  transform:scale(1.1);
+
+  background:#0097a7;
+}
+
+/* Lap Section */
+
+.lap-box{
+
+  margin-top:25px;
+}
+
+#laps{
+
+  list-style:none;
+
+  max-height:150px;
+
+  overflow-y:auto;
+
+  margin-top:10px;
+}
+
+#laps li{
+
+  padding:8px;
+
+  margin:5px 0;
+
+  background:rgba(255,255,255,0.2);
+
+  border-radius:8px;
+}
+
+/* Responsive */
+
+@media(max-width:500px){
+
+  .container{
+
+    width:90%;
+  }
+
+  #display{
+
+    font-size:28px;
+  }
+
+}
